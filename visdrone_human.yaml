@@ -1,0 +1,5 @@
+train: ../VisDrone/train/images
+val: ../VisDrone/val/images
+
+nc: 1
+names: ['person']

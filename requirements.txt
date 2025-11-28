@@ -1,0 +1,27 @@
+# Ultralytics YOLOv8
+ultralytics==8.3.0
+
+# Computer Vision
+opencv-python==4.9.0.80
+
+# PyTorch (CPU) – safe for all systems
+torch
+torchvision
+torchaudio
+
+# Data processing
+numpy
+pandas
+
+# Visualization
+matplotlib
+seaborn
+
+# Utilities
+tqdm
+pyyaml
+requests
+
+# Jupyter (optional)
+ipython
+notebook
