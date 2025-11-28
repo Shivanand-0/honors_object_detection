@@ -15,7 +15,6 @@ env/
 *.pt
 *.pth
 *.ckpt
-runs/
 results/
 logs/
 
